@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthCare Medicals | Your Trusted Neighborhood Pharmacy</title>
+    <meta name="description" content="Fast, reliable, and trusted neighborhood pharmacy. Order medicines, healthcare products, and get expert guidance online.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sticky Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container container-nav">
+            <a href="#" class="logo">
+                <i class="ph-bold ph-first-aid"></i>
+                <span>HealthCare <span>Medicals</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#order">Order Online</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="tel:+1234567890" class="btn btn-primary">
+                    <i class="ph-bold ph-phone"></i> Call Now
+                </a>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="ph-bold ph-list"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-grid">
+            <div class="hero-content reveal-left">
+                <span class="badge">Trusted Neighborhood Pharmacy</span>
+                <h1>Fast, Reliable & <span>Trusted</span> Pharmacy Near You</h1>
+                <p>We provide genuine medicines, healthcare products, and expert guidance to ensure your family's health is never compromised.</p>
+                <div class="hero-btns">
+                    <a href="#order" class="btn btn-primary btn-lg">Order Medicines</a>
+                    <a href="#contact" class="btn btn-outline btn-lg">Contact Us</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="15">0</h3>
+                        <span>Years Experience</span>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="50">0</h3>
+                        <span>K+ Happy Clients</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image-wrapper reveal-right">
+                <div class="hero-image-bg"></div>
+                <img src="assets/images/hero.png" alt="HealthCare Medicals Hero" class="hero-img">
+                <div class="hero-floating-card card-1">
+                    <i class="ph-fill ph-check-circle"></i>
+                    <div>
+                        <strong>Genuine Meds</strong>
+                        <small>100% Quality Assurance</small>
+                    </div>
+                </div>
+                <div class="hero-floating-card card-2">
+                    <i class="ph-fill ph-clock"></i>
+                    <div>
+                        <strong>Fast Delivery</strong>
+                        <small>Within 30 Minutes</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h2>Our Premium <span>Services</span></h2>
+                <p>Specialized healthcare services tailored for your well-being.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal-up" style="transition-delay: 0.1s;">
+                    <div class="icon-box"><i class="ph-bold ph-prescription"></i></div>
+                    <h3>Prescription Medicines</h3>
+                    <p>Genuine medicines with expert consultation from certified pharmacists.</p>
+                </div>
+                <div class="service-card reveal-up" style="transition-delay: 0.2s;">
+                    <div class="icon-box"><i class="ph-bold ph-pill"></i></div>
+                    <h3>OTC Medicines</h3>
+                    <p>Wide range of over-the-counter medicines for quick relief from minor ailments.</p>
+                </div>
+                <div class="service-card reveal-up" style="transition-delay: 0.3s;">
+                    <div class="icon-box"><i class="ph-bold ph-heartbeat"></i></div>
+                    <h3>Health Supplements</h3>
+                    <p>Quality vitamins and supplements to boost your immunity and overall health.</p>
+                </div>
+                <div class="service-card reveal-up" style="transition-delay: 0.4s;">
+                    <div class="icon-box"><i class="ph-bold ph-baby"></i></div>
+                    <h3>Baby Care</h3>
+                    <p>Dedicated range of products for your little ones, ensuring safety and comfort.</p>
+                </div>
+                <div class="service-card reveal-up" style="transition-delay: 0.5s;">
+                    <div class="icon-box"><i class="ph-bold ph-sparkle"></i></div>
+                    <h3>Personal Care</h3>
+                    <p>Premium skincare, haircare, and hygiene products from top brands.</p>
+                </div>
+                <div class="service-card reveal-up" style="transition-delay: 0.6s;">
+                    <div class="icon-box"><i class="ph-bold ph-thermometer"></i></div>
+                    <h3>Medical Equipment</h3>
+                    <p>BP monitors, thermometers, and other essential medical devices.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h2>Featured <span>Products</span></h2>
+                <p>Top-quality healthcare essentials at competitive prices.</p>
+            </div>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card reveal-up">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop" alt="Paracetamol">
+                        <div class="product-overlay">
+                            <button class="btn btn-sm btn-light">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Paracetamol 500mg</h4>
+                        <div class="price">$5.99</div>
+                        <button class="btn btn-primary btn-block">Add to Cart</button>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card reveal-up" style="transition-delay: 0.1s;">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1550573105-df25528c1c4b?w=400&h=400&fit=crop" alt="Vitamin C">
+                        <div class="product-overlay">
+                            <button class="btn btn-sm btn-light">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Vitamin C Zinc Tablets</h4>
+                        <div class="price">$12.49</div>
+                        <button class="btn btn-primary btn-block">Add to Cart</button>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card reveal-up" style="transition-delay: 0.2s;">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?w=400&h=400&fit=crop" alt="BP Monitor">
+                        <div class="product-overlay">
+                            <button class="btn btn-sm btn-light">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Digital BP Monitor</h4>
+                        <div class="price">$45.00</div>
+                        <button class="btn btn-primary btn-block">Add to Cart</button>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card reveal-up" style="transition-delay: 0.3s;">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400&h=400&fit=crop" alt="Hand Sanitizer">
+                        <div class="product-overlay">
+                            <button class="btn btn-sm btn-light">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Herbal Hand Sanitizer</h4>
+                        <div class="price">$3.50</div>
+                        <button class="btn btn-primary btn-block">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Medicine Order Form -->
+    <section class="order-section" id="order">
+        <div class="container order-grid">
+            <div class="order-content reveal-left">
+                <h2>Easy Online <span>Medicine</span> Ordering</h2>
+                <p>Upload your prescription and we'll deliver the medicines to your doorstep in no time.</p>
+                <ul class="feature-list">
+                    <li><i class="ph-bold ph-check"></i> 100% Genuine Medicines</li>
+                    <li><i class="ph-bold ph-check"></i> Certified Pharmacist Review</li>
+                    <li><i class="ph-bold ph-check"></i> Secure & Private Handling</li>
+                </ul>
+            </div>
+            <div class="order-form-wrapper reveal-right">
+                <form class="order-form" id="medicine-order-form">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" placeholder="Enter phone number" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="medicine">Medicine List (Optional if uploading prescription)</label>
+                        <textarea id="medicine" rows="3" placeholder="List medicines or extra notes"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label class="file-upload">
+                            <i class="ph-bold ph-upload-simple"></i>
+                            <span>Upload Prescription</span>
+                            <input type="file" id="prescription" accept="image/*,.pdf" hidden>
+                        </label>
+                        <div id="file-name-display" class="file-name"></div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block btn-lg">Submit Order</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h2>What Our <span>Customers</span> Say</h2>
+                <p>Don't just take our word for it, hear from the community we serve.</p>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card reveal-up">
+                    <div class="stars">
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                    </div>
+                    <p>"Very reliable pharmacy with quick delivery. They always have all the medicines I need for my parents. Highly recommended!"</p>
+                    <div class="reviewer">
+                        <div class="reviewer-img">JD</div>
+                        <div>
+                            <strong>John Doe</strong>
+                            <span>Regular Customer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card reveal-up" style="transition-delay: 0.1s;">
+                    <div class="stars">
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                    </div>
+                    <p>"Affordable medicines and friendly staff. They took the time to explain the dosage and side effects. Truly care about patients."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-img">SA</div>
+                        <div>
+                            <strong>Sarah Adams</strong>
+                            <span>Local Resident</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card reveal-up" style="transition-delay: 0.2s;">
+                    <div class="stars">
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                        <i class="ph-fill ph-star"></i>
+                    </div>
+                    <p>"Best medical shop in the area. The online prescription upload is a life-saver for busy professionals like me. Five stars!"</p>
+                    <div class="reviewer">
+                        <div class="reviewer-img">MK</div>
+                        <div>
+                            <strong>Michael Knight</strong>
+                            <span>Business Owner</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact -->
+    <section class="contact" id="contact">
+        <div class="container contact-grid">
+            <div class="contact-info reveal-left">
+                <div class="section-header" style="text-align: left; margin: 0;">
+                    <h2>Find <span>Us</span></h2>
+                    <p>Visit our pharmacy or reach out via call/message.</p>
+                </div>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <i class="ph-bold ph-map-pin"></i>
+                        <div>
+                            <strong>Our Address</strong>
+                            <p>123 Healthy Street, Medic Square, City 45678</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="ph-bold ph-phone"></i>
+                        <div>
+                            <strong>Phone Number</strong>
+                            <p>+1 (234) 567-890</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="ph-bold ph-clock"></i>
+                        <div>
+                            <strong>Opening Hours</strong>
+                            <p>Mon - Sat: 08:00 AM - 10:00 PM<br>Sun: 09:00 AM - 02:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-socials">
+                    <a href="#" class="social-btn"><i class="ph-bold ph-facebook-logo"></i></a>
+                    <a href="#" class="social-btn"><i class="ph-bold ph-instagram-logo"></i></a>
+                    <a href="#" class="social-btn"><i class="ph-bold ph-whatsapp-logo"></i></a>
+                </div>
+            </div>
+            <div class="contact-map reveal-right">
+                <!-- Simulated Google Map Embed -->
+                <div class="map-placeholder">
+                   <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.752352822437!2d78.38464367510344!3d17.423668101740954!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb93fa0172eefb%3A0x6a2c98d62916eec1!2sHealthCare%20Medicals!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Growth / About Us -->
+    <section class="about-us bg-light">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content reveal-left">
+                    <h2>Why We Built This <span>Digital Pharmacy</span></h2>
+                    <p>In today's fast-paced world, access to healthcare should be seamless. Our digital presence helps you:</p>
+                    <ul class="growth-points">
+                        <li>
+                            <i class="ph-bold ph-chart-line-up"></i>
+                            <div>
+                                <strong>Better Customer Reach</strong>
+                                <p>Reaching every corner of our neighborhood with reliable healthcare.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="ph-bold ph-shield-check"></i>
+                            <div>
+                                <strong>Improved Customer Trust</strong>
+                                <p>Transparent pricing and verified pharmacist guidance for every order.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="ph-bold ph-globe"></i>
+                            <div>
+                                <strong>24/7 Connectivity</strong>
+                                <p>Discover products and submit orders anytime, from anywhere.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="about-video reveal-right">
+                    <!-- Placeholder image for pharmacy interior -->
+                    <img src="https://images.unsplash.com/photo-1576091160550-2173599bd14e?w=800&h=500&fit=crop" alt="Our Pharmacy Interior" style="border-radius: 20px; box-shadow: var(--shadow-lg);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="#" class="logo footer-logo">
+                    <i class="ph-bold ph-first-aid"></i>
+                    <span>HealthCare <span>Medicals</span></span>
+                </a>
+                <p>Your trusted neighborhood pharmacy committed to your health and well-being since 2009.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#order">Order Online</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <ul>
+                    <li><a href="#">Medicines</a></li>
+                    <li><a href="#">Health Drinks</a></li>
+                    <li><a href="#">Skin Care</a></li>
+                    <li><a href="#">Medical Kits</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Get health tips and offers delivered to your inbox.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email">
+                    <button type="submit" class="btn btn-primary"><i class="ph-bold ph-paper-plane-right"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p>&copy; 2026 HealthCare Medicals. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/1234567890" class="whatsapp-btn" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="ph-fill ph-whatsapp-logo"></i>
+    </a>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
